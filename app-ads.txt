@@ -1,0 +1,2 @@
+# Vendedores de publicidad autorizados de los juegos de Alexis Marín (https://iabtechlab.com/ads-txt/)
+google.com, pub-6871403061481717, DIRECT, f08c47fec0942fa0
